@@ -1,0 +1,28 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0a1626;
+}
+
+#stage {
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+
+#game {
+  display: block;
+  touch-action: manipulation;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.6);
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
